@@ -1,0 +1,10 @@
+{
+  "name": "kakao-chat-digest",
+  "version": "0.1.0",
+  "description": "카카오톡 대화 내보내기 txt를 발언자별 수, 날짜별 흐름, 운영자 인용, 할 일 표로 정리하는 Claude Code 스킬과 파서",
+  "type": "module",
+  "bin": { "kakao-chat-digest": "digest.mjs" },
+  "scripts": { "test": "node --test test/digest.test.mjs" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
